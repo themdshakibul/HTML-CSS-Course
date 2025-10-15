@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Form</title>
+  </head>
+  <body>
+    <form>
+      <label for="name">First Name</label>
+      <input type="text" id="name" placeholder="Enter your First Name" />
+      <br />
+      <label for="name">Last Name</label>
+      <input type="text" id="name" placeholder="Enter you Last Name" />
+      <br />
+      <label for="username">Username</label>
+      <input
+        type="text"
+        id="username"
+        placeholder="Enter your Username"
+        required
+      />
+      <br />
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="Enter your Email" required />
+      <br />
+      <label for="passsword">Password</label>
+      <input
+        type="password"
+        id="passsword"
+        placeholder="Enter your Password"
+        required
+      />
+      <br />
+
+      <h1>Select Gender</h1>
+
+      <input type="radio" name="gender" id="option1" value="male" />
+      <label for="option1">Male</label>
+      <br />
+      <input type="radio" name="gender" id="option2" value="female" />
+      <label for="option2">Female</label>
+      <br />
+      <input type="radio" name="gender" id="option3" value="Other" />
+      <label for="option3">Other</label>
+
+      <br />
+
+      <h1>Select Age</h1>
+
+      <input type="radio" name="age" id="option1" value="18-25" />
+      <label for="option1">18-25</label>
+      <input type="radio" name="age" id="option2" value="25-35" />
+      <label for="option2">25-35</label>
+      <input type="radio" name="age" id="option3" value="35-45" />
+      <label for="option3">35-45</label>
+      <input type="radio" name="age" id="option4" value="45-50+" />
+      <label for="option4">45-50+</label>
+
+      <br />
+
+      <h1>Security Question</h1>
+
+      <label for="question">Security Question</label>
+      <select name="question" id="question">
+        <option value="q1">
+          What colour are your favourite pair of socks?
+        </option>
+        <option value="q2">If your could be a vegetable, what it be?</option>
+        <option value="q3">What is your best ever security question</option>
+      </select>
+
+      <br />
+
+      <label for="answer">Security question answer</label>
+      <input type="text" id="answer" name="answer" />
+
+      <br />
+      <label for="bio">Your bio</label>
+      <br />
+      <textarea
+        name="bio"
+        id="bio"
+        cols="40"
+        rows="10"
+        placeholder="about you....."
+      ></textarea>
+
+      <br />
+      <input type="submit" value="Submit the Form" />
+    </form>
+  </body>
+</html>
